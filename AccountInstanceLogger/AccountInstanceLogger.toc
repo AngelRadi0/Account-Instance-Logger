@@ -1,0 +1,8 @@
+﻿## Interface: 30300
+## Title: Account Instance Logger
+## Notes: Logs instance entries per character and account-wide, with first-hour tracking and reset controls.
+## Author: YourName
+## Version: 1.0
+## SavedVariables: AccountInstanceLoggerDB
+
+AccountInstanceLogger.lua
